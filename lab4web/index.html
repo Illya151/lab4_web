@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Пошук Країн</title>
+</head>
+<body>
+    <div class="card">
+        <h2>Інформація про країну</h2>
+        <div class="form-group">
+            <input type="text" id="countryCode" placeholder="Введіть ISO-код (ua, us, gb...)">
+            <button id="fetchBtn">Дізнатися</button>
+        </div>
+        
+        <div id="statusMessage"></div>
+        
+        <div id="resultArea" class="hidden">
+            <p><strong>Країна:</strong> <span id="resName"></span></p>
+            <p><strong>Столиця:</strong> <span id="resCap"></span></p>
+            <p><strong>Регіон:</strong> <span id="resReg"></span></p>
+            <p><strong>Дохід:</strong> <span id="resInc"></span></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
